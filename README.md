@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1472-design-browser-history](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/1472-design-browser-history) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2460-apply-operations-to-an-array](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/2460-apply-operations-to-an-array) |
 | [2601-prime-subtraction-operation](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/2601-prime-subtraction-operation) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1346-check-if-n-and-its-double-exist](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2671-frequency-tracker](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/2671-frequency-tracker) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/1508-range-sum-of-sorted-subarray-sums) |
+| [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/3462-maximum-sum-with-at-most-k-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/4014-minimum-total-price-after-applying-discounts) |
@@ -262,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0786-k-th-smallest-prime-fraction](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/0786-k-th-smallest-prime-fraction) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/3462-maximum-sum-with-at-most-k-elements) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/praveen-cod/MyLeetCodeProblems/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sliding Window
