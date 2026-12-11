@@ -16,7 +16,6 @@ class Solution {
                 if(i+1 == l.size()) c++;
             }
         }
-        IO.println(mp);
         return c;
     }
 }
